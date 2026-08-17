@@ -1,0 +1,8 @@
+# Cline workspace rules
+
+- Keep changes surgical and focused on the task.
+- Prefer existing project patterns and conventions over introducing new abstractions.
+- Validate with the smallest relevant existing test or build command.
+- Do not add dependencies or broad refactors unless they are required.
+- Keep comments minimal and only add them when they clarify non-obvious logic.
+- Before finalizing, review the diff for accidental or unrelated edits.
